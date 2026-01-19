@@ -1,0 +1,143 @@
+[
+  {
+    "bottomAppBar": [
+      {
+        "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9x-Ld4f3vhqG9CR3Zmuw81T_tVAuxayS1vivw7ayvSg&s",
+        "label": "Home",
+        "action": {
+          "type": "navigate",
+          "screenId": "HomeScreen"
+        }
+      },
+      {
+        "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQluKkZiOMpIuiGA_-zsl0XLMTFddB2jPQ4UKk7mvAdiQ&s",
+        "label": "Event",
+        "action": {
+          "type": "navigate",
+          "screenId": "EventScreen"
+        }
+      },
+      {
+        "icon": "https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.dlf.pt%2Fdfpng%2Fmiddlepng%2F386-3864111_monitoring-and-tracking-icon-png-download-real-time.png&tbnid=eDUZri881-6YSM&vet=12ahUKEwjDhevfyqeCAxVGUWwGHTEIDPkQMygaegQIARB7..i&imgrefurl=https%3A%2F%2Fwww.dlf.pt%2Fddetail%2Fhhbmiow_monitoring-and-tracking-icon-png-download-real-time%2F&docid=gd9pp0C41TV89M&w=860&h=661&q=monitoring%20events%20icon%20url&ved=2ahUKEwjDhevfyqeCAxVGUWwGHTEIDPkQMygaegQIARB7",
+        "label": "Monitoring",
+        "action": {
+          "type": "navigate",
+          "screenId": "MonitoringScreen"
+        }
+      },
+      {
+        "icon": "https://www.google.com/imgres?imgurl=https%3A%2F%2Ffreesvg.org%2Fimg%2Fabstract-user-flat-4.png&tbnid=KhUtUAC-M9M1KM&vet=12ahUKEwjA0MCEy6eCAxVLcWwGHWNPATwQMygLegQIARBa..i&imgrefurl=https%3A%2F%2Ffreesvg.org%2Fusers-profile-icon&docid=3vG4DIAGZjyBxM&w=600&h=600&q=Profile%20events%20icon%20url&ved=2ahUKEwjA0MCEy6eCAxVLcWwGHWNPATwQMygLegQIARBa",
+        "label": "Account",
+        "action": {
+          "type": "navigate",
+          "screenId": "AccountScreen"
+        }
+      }
+    ]
+  },
+  {
+    "id": "HomeScreen",
+    "children": [
+      {
+        "type": "ImageView",
+        "src": "https://media.istockphoto.com/id/1340117122/photo/cube-with-shopping-trolley-symbol-on-the-laptop-keyboard.jpg?s=2048x2048&w=is&k=20&c=QjEKcZdrJCcQhq8Z-ul0T8nxLdeSmVeU6xjXXItH7EU=",
+        "width": "200",
+        "height": "300"
+      },
+      {
+        "type": "TextView",
+        "text": "Abhinav Shukla",
+        "width": "150",
+        "height": "50"
+      },
+      {
+        "type": "Button",
+        "text": "Submit",
+        "width": "90",
+        "height": "30",
+        "action": {
+          "type": "navigate",
+          "screenId": "DetailsScreen"
+        }
+      }
+    ]
+  },
+  {
+    "id": "EventScreen",
+    "children": [
+      {
+        "type": "TextView",
+        "text": "Abhinav Shukla",
+        "width": "550",
+        "height": "50"
+      },
+      {
+        "type": "ImageView",
+        "src": "https://media.istockphoto.com/id/1340117122/photo/cube-with-shopping-trolley-symbol-on-the-laptop-keyboard.jpg?s=2048x2048&w=is&k=20&c=QjEKcZdrJCcQhq8Z-ul0T8nxLdeSmVeU6xjXXItH7EU=",
+        "width": "350",
+        "height": "450"
+      }
+    ]
+  },
+  {
+    "id": "MonitoringScreen",
+    "children": [
+      {
+        "type": "ImageView",
+        "src": "https://media.istockphoto.com/id/1340117122/photo/cube-with-shopping-trolley-symbol-on-the-laptop-keyboard.jpg?s=2048x2048&w=is&k=20&c=QjEKcZdrJCcQhq8Z-ul0T8nxLdeSmVeU6xjXXItH7EU=",
+        "width": "200",
+        "height": "300"
+      },
+      {
+        "type": "TextView",
+        "text": "Abhinav Shukla",
+        "width": "150",
+        "height": "50"
+      },
+      {
+        "type": "Button",
+        "text": "Submit",
+        "width": "90",
+        "height": "30",
+        "action": {
+          "type": "navigate",
+          "screenId": "DetailsScreen"
+        }
+      }
+    ]
+  },
+  {
+    "id": "AccountScreen",
+    "children": [
+      {
+        "type": "TextView",
+        "text": "Abhinav Shukla",
+        "width": "550",
+        "height": "50"
+      },
+      {
+        "type": "ImageView",
+        "src": "https://media.istockphoto.com/id/1340117122/photo/cube-with-shopping-trolley-symbol-on-the-laptop-keyboard.jpg?s=2048x2048&w=is&k=20&c=QjEKcZdrJCcQhq8Z-ul0T8nxLdeSmVeU6xjXXItH7EU=",
+        "width": "350",
+        "height": "450"
+      }
+    ]
+  },
+  {
+    "id": "DetailsScreen",
+    "children": [
+      {
+        "type": "ImageView",
+        "src": "https://cdn.pixabay.com/photo/2016/10/26/19/00/domain-names-1772243_1280.jpg",
+        "width": "350",
+        "height": "450"
+      },
+      {
+        "type": "TextView",
+        "text": "This is a new screen",
+        "width": "150",
+        "height": "50"
+      }
+    ]
+  }
+]
